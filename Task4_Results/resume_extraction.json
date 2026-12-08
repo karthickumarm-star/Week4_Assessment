@@ -1,0 +1,102 @@
+{
+    "without_json_mode": {
+        "invalid": 0,
+        "data": [
+            {
+                "name": "Rahul",
+                "skills": [
+                    "Python",
+                    "SQL",
+                    "AWS"
+                ],
+                "years_experience": 3.0
+            },
+            {
+                "name": "Priya",
+                "skills": [
+                    "Java",
+                    "Python",
+                    "machine learning"
+                ],
+                "years_experience": 5.0
+            },
+            {
+                "name": "Arun",
+                "skills": [
+                    "Excel",
+                    "SQL",
+                    "Power BI"
+                ],
+                "years_experience": 2.0
+            },
+            {
+                "name": "Divya",
+                "skills": [
+                    "Python",
+                    "Django",
+                    "AWS"
+                ],
+                "years_experience": 4.0
+            },
+            {
+                "name": "Kumar",
+                "skills": [
+                    "PySpark",
+                    "SQL",
+                    "Snowflake"
+                ],
+                "years_experience": 6.0
+            }
+        ]
+    },
+    "with_json_mode": {
+        "invalid": 0,
+        "data": [
+            {
+                "name": "Rahul",
+                "skills": [
+                    "Python",
+                    "SQL",
+                    "AWS"
+                ],
+                "years_experience": 3.0
+            },
+            {
+                "name": "Priya",
+                "skills": [
+                    "Java",
+                    "Python",
+                    "machine learning"
+                ],
+                "years_experience": 5.0
+            },
+            {
+                "name": "Arun",
+                "skills": [
+                    "Excel",
+                    "SQL",
+                    "Power BI"
+                ],
+                "years_experience": 2.0
+            },
+            {
+                "name": "Divya",
+                "skills": [
+                    "Python",
+                    "Django",
+                    "AWS"
+                ],
+                "years_experience": 4.0
+            },
+            {
+                "name": "Kumar",
+                "skills": [
+                    "PySpark",
+                    "SQL",
+                    "Snowflake"
+                ],
+                "years_experience": 6.0
+            }
+        ]
+    }
+}

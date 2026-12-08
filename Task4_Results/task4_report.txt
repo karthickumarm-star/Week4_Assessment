@@ -1,0 +1,25 @@
+WEEK 4 TASK 4 - PROMPT ENGINEERING TOOLKIT
+=============================================
+
+TICKET ACCURACY
+V1: 11/15 (73.33%)
+
+RESUME JSON VALIDATION
+Without JSON mode: 0/5 invalid
+With JSON mode: 0/5 invalid
+
+REASONING TEST
+Normal: 5/5
+Step by step: 5/5
+
+CREATIVE EXPERIMENT
+Temperature_0_TopP_0.3: 5 runs, 5 unique outputs
+Temperature_0_TopP_0.95: 5 runs, 5 unique outputs
+Temperature_0.7_TopP_0.3: 4 runs, 4 unique outputs
+Temperature_0.7_TopP_0.95: 5 runs, 5 unique outputs
+Temperature_1.2_TopP_0.3: 4 runs, 4 unique outputs
+Temperature_1.2_TopP_0.95: 4 runs, 4 unique outputs
+
+API status: Completed without quota error
+
+Task 4 execution finished.

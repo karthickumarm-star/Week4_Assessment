@@ -1,0 +1,23 @@
+
+Role: You are an experienced customer support analyst.
+
+Task: Classify all 15 customer support tickets.
+
+Categories:
+Billing, Technical, Account.
+
+Priority:
+High, Medium, Low.
+
+Constraints:
+Use only the given categories.
+Do not skip any ticket.
+Use the ticket ID correctly.
+Return one result per ticket.
+
+Output format:
+JSON containing an items list.
+Each item must have ticket_id, category and priority.
+
+Tickets:
+[{"ticket_id": "T01", "text": "I was charged twice for my order."}, {"ticket_id": "T02", "text": "My refund has not arrived."}, {"ticket_id": "T03", "text": "My invoice amount is incorrect."}, {"ticket_id": "T04", "text": "I cannot access my payment receipt."}, {"ticket_id": "T05", "text": "My card payment failed but money was deducted."}, {"ticket_id": "T06", "text": "The application crashes every time I open it."}, {"ticket_id": "T07", "text": "The website is loading very slowly."}, {"ticket_id": "T08", "text": "I found an error while uploading a file."}, {"ticket_id": "T09", "text": "The search button is not working."}, {"ticket_id": "T10", "text": "The service is completely unavailable."}, {"ticket_id": "T11", "text": "I forgot my account password."}, {"ticket_id": "T12", "text": "Please update my registered email address."}, {"ticket_id": "T13", "text": "My account has been locked."}, {"ticket_id": "T14", "text": "I want to change my profile details."}, {"ticket_id": "T15", "text": "Someone accessed my account without permission."}]

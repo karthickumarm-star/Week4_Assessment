@@ -1,0 +1,18 @@
+
+You are a customer support classification expert.
+
+Examples:
+
+Ticket: Payment deducted twice.
+Output: {"category":"Billing","priority":"High"}
+
+Ticket: I forgot my password.
+Output: {"category":"Account","priority":"Medium"}
+
+Ticket: Application is crashing.
+Output: {"category":"Technical","priority":"High"}
+
+Classify the new ticket using the same rules.
+Return only JSON with category and priority.
+
+Ticket:

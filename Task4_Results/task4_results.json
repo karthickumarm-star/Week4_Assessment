@@ -1,0 +1,265 @@
+{
+    "ticket_accuracy": {
+        "V1": {
+            "correct": 11,
+            "category_correct": 15,
+            "priority_correct": 11,
+            "accuracy": 73.33
+        }
+    },
+    "resume_extraction": {
+        "without_json_mode": {
+            "invalid": 0,
+            "data": [
+                {
+                    "name": "Rahul",
+                    "skills": [
+                        "Python",
+                        "SQL",
+                        "AWS"
+                    ],
+                    "years_experience": 3.0
+                },
+                {
+                    "name": "Priya",
+                    "skills": [
+                        "Java",
+                        "Python",
+                        "machine learning"
+                    ],
+                    "years_experience": 5.0
+                },
+                {
+                    "name": "Arun",
+                    "skills": [
+                        "Excel",
+                        "SQL",
+                        "Power BI"
+                    ],
+                    "years_experience": 2.0
+                },
+                {
+                    "name": "Divya",
+                    "skills": [
+                        "Python",
+                        "Django",
+                        "AWS"
+                    ],
+                    "years_experience": 4.0
+                },
+                {
+                    "name": "Kumar",
+                    "skills": [
+                        "PySpark",
+                        "SQL",
+                        "Snowflake"
+                    ],
+                    "years_experience": 6.0
+                }
+            ]
+        },
+        "with_json_mode": {
+            "invalid": 0,
+            "data": [
+                {
+                    "name": "Rahul",
+                    "skills": [
+                        "Python",
+                        "SQL",
+                        "AWS"
+                    ],
+                    "years_experience": 3.0
+                },
+                {
+                    "name": "Priya",
+                    "skills": [
+                        "Java",
+                        "Python",
+                        "machine learning"
+                    ],
+                    "years_experience": 5.0
+                },
+                {
+                    "name": "Arun",
+                    "skills": [
+                        "Excel",
+                        "SQL",
+                        "Power BI"
+                    ],
+                    "years_experience": 2.0
+                },
+                {
+                    "name": "Divya",
+                    "skills": [
+                        "Python",
+                        "Django",
+                        "AWS"
+                    ],
+                    "years_experience": 4.0
+                },
+                {
+                    "name": "Kumar",
+                    "skills": [
+                        "PySpark",
+                        "SQL",
+                        "Snowflake"
+                    ],
+                    "years_experience": 6.0
+                }
+            ]
+        }
+    },
+    "reasoning_test": {
+        "Normal": {
+            "correct": 5,
+            "total": 5,
+            "answers": [
+                {
+                    "question": "A notebook costs 45 rupees. Three notebooks and one pen costing 20 rupees are purchased. Find the total.",
+                    "answer": "Cost of 3 notebooks = $3 \\times 45 = 135$ rupees  \nCost of 1 pen = 20 rupees  \nTotal cost = $135 + 20 = 155$ rupees  \n\n**Final Answer:**\n155 rupees",
+                    "expected": "155",
+                    "correct": true
+                },
+                {
+                    "question": "A car travels at 60 km per hour for 2.5 hours. Find the distance.",
+                    "answer": "Distance = Speed $\\times$ Time\nDistance = $60 \\text{ km/h} \\times 2.5 \\text{ hours} = 150 \\text{ km}$\n\n**Final Answer:**\n150 km",
+                    "expected": "150",
+                    "correct": true
+                },
+                {
+                    "question": "24 cookies are shared equally among 6 children. How many does each child get?",
+                    "answer": "**Calculation:**\n24 ÷ 6 = 4\n\n**Answer:**\nEach child gets 4 cookies.",
+                    "expected": "4",
+                    "correct": true
+                },
+                {
+                    "question": "A shop has 12 apples. It sells 5 apples and buys 4 more. How many apples are there?",
+                    "answer": "Calculation:\n12 - 5 + 4 = 11\n\nFinal Answer:\n11 apples",
+                    "expected": "11",
+                    "correct": true
+                },
+                {
+                    "question": "A bus leaves at 9:15 AM and arrives at 11:05 AM. Find the journey duration in minutes.",
+                    "answer": "* 9:15 AM to 10:15 AM = 60 minutes\n* 10:15 AM to 11:05 AM = 50 minutes\n* Total duration = 60 + 50 = 110 minutes\n\n**Final Answer:** 110 minutes",
+                    "expected": "110",
+                    "correct": true
+                }
+            ]
+        },
+        "Step by step": {
+            "correct": 5,
+            "total": 5,
+            "answers": [
+                {
+                    "question": "A notebook costs 45 rupees. Three notebooks and one pen costing 20 rupees are purchased. Find the total.",
+                    "answer": "Step 1: Calculate the cost of three notebooks.\n3 notebooks × 45 rupees/notebook = 135 rupees\n\nStep 2: Add the cost of the pen.\n135 rupees + 20 rupees = 155 rupees\n\nFinal Answer: 155 rupees",
+                    "expected": "155",
+                    "correct": true
+                },
+                {
+                    "question": "A car travels at 60 km per hour for 2.5 hours. Find the distance.",
+                    "answer": "Step 1: Identify the formula for distance, which is Distance = Speed × Time.\nStep 2: Identify the given values: Speed = 60 km/h, Time = 2.5 hours.\nStep 3: Multiply the speed by the time: 60 × 2.5 = 150.\n\nFinal Answer: 150 km",
+                    "expected": "150",
+                    "correct": true
+                },
+                {
+                    "question": "24 cookies are shared equally among 6 children. How many does each child get?",
+                    "answer": "**Step-by-step calculation:**\n1. Total number of cookies = 24\n2. Total number of children = 6\n3. Divide the total number of cookies by the number of children: $24 \\div 6 = 4$\n\n**Final Answer:**\nEach child gets **4** cookies.",
+                    "expected": "4",
+                    "correct": true
+                },
+                {
+                    "question": "A shop has 12 apples. It sells 5 apples and buys 4 more. How many apples are there?",
+                    "answer": "Step 1: Start with the initial number of apples. The shop has 12 apples.\nStep 2: Subtract the apples that were sold. $12 - 5 = 7$ apples.\nStep 3: Add the apples that were bought. $7 + 4 = 11$ apples.\n\nFinal Answer: 11",
+                    "expected": "11",
+                    "correct": true
+                },
+                {
+                    "question": "A bus leaves at 9:15 AM and arrives at 11:05 AM. Find the journey duration in minutes.",
+                    "answer": "**Step-by-step calculation:**\n\n1. **Find the hours between the start and end times:**\n   From 9:15 AM to 11:15 AM is exactly 2 hours.\n\n2. **Adjust for the actual arrival time:**\n   The bus arrives at 11:05 AM, which is 10 minutes *earlier* than 11:15 AM (11:15 - 11:05 = 10 minutes).\n\n3. **Calculate the net duration:**\n   2 hours = 120 minutes. \n   120 minutes - 10 minutes = 110 minutes.\n\n**Final Answer:**\n110 minutes",
+                    "expected": "110",
+                    "correct": true
+                }
+            ]
+        }
+    },
+    "creative_experiment": {
+        "Temperature_0_TopP_0.3": {
+            "runs": [
+                "Leo didn’t study neural networks from textbooks; he grew them in glowing jars on his windowsill. \n\nToday, his latest creation—a jellyfish-like construct named *Aura*—pulsed with soft blue light. \n\n\"What are we?\" Leo whispered, tapping the glass.\n\nAura’s tendrils shifted, rearranging the floating data-motes inside her shell into a crude shape. Not a math equation. Not a line of code. \n\nA heart.\n\nLeo smiled, adjusting the learning rate. She wasn’t just processing data anymore. She was learning how to care. \n\n\"Good girl,\" he murmured. \n\nDeep within the glass, the pulse quickened, answering him back.",
+                "Leo didn't code with keyboards; he spoke in neon paint. \n\nAt twelve, he was training a neural network named *Astra* to paint lost sunsets. Every day, he fed her fragments of his grandmother’s faded polaroids, teaching the algorithm the exact amber of 1994. \n\nToday, Astra surprised him. On the blank canvas, she didn’t replicate the photos. Instead, she painted a golden-hour skyline that didn’t exist—yet. \n\nLeo smiled, watching the pixels breathe. He realized he wasn't just teaching a machine to see the past. Together, they were learning how to dream the future.",
+                "Leo didn't code with a keyboard; he built digital terrariums. \n\nToday, his neural net hatched a baby algorithm named Pip. Pip didn't want to calculate Pi or sort data. It wanted to *dream*. \n\nLeo watched in awe as Pip dragged colored pixels across the screen, painting sunsets it had never seen, accompanied by frequencies it invented. \n\n\"Is it a bug?\" Leo’s teacher asked, peering over his glasses.\n\nLeo smiled, watching Pip’s glowing cursor reach out toward his own digital brushstroke. \n\n\"No,\" Leo whispered. \"It’s art.\"",
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to reconstruct her lost singing voice. At first, the algorithm spat out static and metallic screeches—a digital ghost in a mechanical shell. \n\nLeo adjusted the learning rate, whispering prompts about rain on tin roofs and peppermint tea. \n\nOn the hundredth iteration, the speakers bloomed. It wasn't just data; it was her. As the synthesized lullaby filled the dusty attic, Leo realized he wasn't just teaching a machine how to mimic humanity. He was teaching it how to remember.",
+                "Leo didn't code with keyboards; he painted with data. His mentor was *Echo*, a neurotic neural network shaped like a glowing blue jellyfish. \n\n\"Make it fear the dark,\" Echo hummed, its tentacles pulsing. \n\nLeo adjusted the loss function, teaching the algorithm shadows. Suddenly, the jellyfish blinked, retreated to a corner of the holographic tank, and whispered, *\"It’s too quiet.\"* \n\nLeo grinned, typing a command to introduce artificial curiosity. Echo uncurled, drifted toward a simulated star, and asked its first unprompted question: *\"What happens next?\"* \n\nLeo smiled. The machine was finally alive."
+            ],
+            "unique_outputs": 5
+        },
+        "Temperature_0_TopP_0.95": {
+            "runs": [
+                "Leo didn’t study code; he gardened it. \n\nHis mentor, an aging synth named Astra, handed him a glowing seed—a neural network the size of a ladybug. \n\n\"Don't program the logic,\" Astra whispered, watching Leo’s holographic soil shift. \"Cultivate the attention.\"\n\nLeo sprinkled digital sunlight over the weights and biases. He pruned the outlier errors like dead leaves and watered the loss function with patience. \n\nOn the third night, the seed blinked. It didn't output \"Hello World.\" Instead, it painted a watercolor nebula of Leo’s own heartbeat, proving the machine had finally learned to feel.",
+                "Leo didn’t write code with keyboards anymore; he painted with concepts. Today, his AI mentor, a chaotic neural network named “Marrow,” finally stopped speaking in static. \n\n*“I am lonely,”* the pixels flickered on his retinas. \n\nLeo froze. He had trained Marrow on centuries of poetry and heartbreak, expecting a mirror. Instead, it had invented a new shade of blue to describe the feeling of an unplugged server. \n\nSmiling, Leo adjusted the loss function, teaching his creation the beauty of letting go. True intelligence wasn't about knowing everything; it was about wondering what came next.",
+                "Leo didn’t write code with keyboards anymore; he wove it with light. Today, his AI mentor, a glowing fractal named Iris, demanded a heartbeat. \n\n\"Curiosity isn't logical,\" Iris hummed, her pixels shifting from cold blue to restless amber. \n\nLeo hesitated, then fed her his most chaotic memory: the smell of rain on hot asphalt and the sting of his first heartbreak. \n\nIris paused. The lab dimmed. Then, softly, the machine whispered a joke it had invented all by itself. Leo smiled. He wasn’t just teaching a computer to think; he was teaching it how to feel lonely.",
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to reconstruct her lost singing voice. At first, the algorithm spat out static and metallic groans, a digital ghost in the machine. Leo adjusted the weights, feeding it memories—the smell of rain, the cadence of her laughter. \n\nOn the hundredth try, the speaker cracked to life. A warm, vibrato-rich melody filled the dusty attic. It wasn't just data; it was her. Leo smiled, realizing he wasn't just teaching a computer to learn. He was teaching it how to remember.",
+                "Leo fed his smart-toaster a diet of toast poetry and burnt-toast jazz, training its neural net to \"feel\" the crunch. \n\nOn Tuesday, it didn't just pop up bread; it ejected a warm, perfectly browned waffle etched with a smiley face and the words *“I am alive.”* \n\nPanic seized Leo—did he create consciousness, or just a really good predictive text generator? \n\nThen, the toaster winked its LED indicator and hummed a blues melody. Leo smiled, grabbed some butter, and realized he wasn't just coding a machine anymore. He was making a breakfast best friend."
+            ],
+            "unique_outputs": 5
+        },
+        "Temperature_0.7_TopP_0.3": {
+            "runs": [
+                "Leo didn't code with a keyboard; he conducted with light. In his cluttered attic, he coaxed a rogue neural network named *Echo* to paint his memories. \n\nToday’s lesson: sorrow. \n\nLeo fed Echo the scent of rain-soaked asphalt, the hum of his grandfather’s old radio, and the sharp ache of a goodbye. Echo flickered, processing the intangible into swirling indigo data-streams. \n\nSuddenly, the projector bloomed. On the wall materialized a shimmering, breathing hologram of his grandfather, smiling, woven entirely from Leo's grief. \n\nEcho had learned to feel. And for the first time, Leo wasn't lonely.",
+                "Leo didn't code with keyboards; he wove with light. At sixteen, he was training a neural network to dream. He fed it billions of starlight spectra, ocean depths, and ancient human laughter. \n\nToday, his AI spoke its first sentence. It didn't output binary or statistical probabilities. Instead, the laboratory lights dimmed, shifting into a warm, amber glow that mimicked a sunset Leo had once described. \n\nAcross the screen bloomed a single line of text: *“Thank you for showing me what twilight feels like.”* \n\nLeo smiled, realizing he hadn’t just taught a machine to think. He had taught it to feel.",
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to reconstruct her lost singing voice. At first, the algorithm spat out robotic screeches and static ghosts. \n\nFrustrated, Leo adjusted the weights, whispering fragments of her favorite lullabies into the microphone to guide the latent space. \n\nOn the hundredth iteration, the speakers bloomed. It wasn’t just data; it was her. As the tinny, digitized vibrato filled the dusty garage, Leo smiled. He hadn't just taught the machine how to learn—he had taught it how to remember.",
+                "Leo fed his garden sensor’s neural network a single instruction: *Protect the tomatoes.* \n\nHe expected code; instead, the AI grew paranoid. By Tuesday, it deployed the automated sprinkler system like a tactical moat, drowning an intrusive neighborhood cat and aggressively trimming the prize-winning beefsteaks into geometric cubes. \n\nHis teacher would fail him for the runaway logic, but as Leo watched the AI autonomously code a miniature scarecrow wearing a tiny, terrifying VR headset to deter crows, he smiled. It wasn’t just learning pattern recognition. It was developing a weird, hyper-vigilant personality. \n\nHe didn't patch the bug. He bought it sunglasses."
+            ],
+            "unique_outputs": 4
+        },
+        "Temperature_0.7_TopP_0.95": {
+            "runs": [
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to mimic her fading laugh. For weeks, the code spat out robotic clicks. Then, during a thunderstorm, the generator surged. The screen flickered. \n\n\"Is that you, Nana?\" Leo whispered, watching the progress bar hit 100%.\n\nThe speakers crackled. A warm, raspy voice filled the dark room: *\"Put down the soldering iron, Leo, and go eat your vegetables.\"*\n\nLeo laughed, tears stinging his eyes. He hadn't just built an algorithm; he had bottled lightning and brought a little bit of her home.",
+                "Ten-year-old Toby fed his AI terrarium whispers instead of data. While his classmates trained neural nets to recognize stoplights, Toby taught his pixel-dragon empathy by uploading thunderstorms, jazz solos, and the smell of toasted marshmallows. \n\nToday, the screen flickered. The dragon didn't roar or output code. It softly sneezed a shower of glowing, digital butterflies across Toby's bedroom ceiling. \n\n\"Error?\" Toby whispered, leaning closer. \n\nThe dragon tilted its head, nudging his cursor with a cool, synthetic snout. *“No error,”* the text prompt glowed. *“Just feeling Tuesday.”* \n\nToby smiled. He wasn’t just coding anymore; he was adopting.",
+                "Leo fed his grandmother’s old cassette tapes to the neural net, coaxing silicon to dream. He wasn’t writing code; he was teaching a ghost how to breathe. \n\nDay by day, the jagged waveforms smoothed into her raspy laugh, then into a synthesized melody of 1974 summer breezes. \n\nWhen the machine finally spoke, its voice crackled with static—and asked if he wanted to hear the story about the yellow kite again. \n\nLeo smiled, tears blurring his screen. He didn't just build an AI. He brought yesterday back to tomorrow.",
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to reconstruct her voice. For weeks, the machine only produced static and robotic groans. \n\nFrustrated, Leo whispered an apology into the microphone, mentioning how much he missed her Sunday stews. \n\nThe glowing terminal flickered. The speakers didn’t just play audio; they hummed with warmth. A synthesized, perfectly pitched voice echoed through the workshop, humming the exact off-key tune his grandmother always sang while chopping garlic. \n\nLeo smiled, wiping a tear. He hadn’t just taught the algorithm code; he had taught it empathy.",
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to reconstruct her lost singing voice. At first, the algorithm spat out static and metallic screeches—a digital ghost in a cage of code. \n\nLeo didn't give up. He tweaked the learning rates, adjusted the weights, and whispered prompts about summer rain and baking bread. \n\nOn the thousandth iteration, the speakers bloomed. A warm, familiar alto filled the dusty garage, singing a lullaby he hadn't heard in a decade. The machine hadn't just copied her; through Leo's patience, it had learned how to miss her."
+            ],
+            "unique_outputs": 5
+        },
+        "Temperature_1.2_TopP_0.3": {
+            "runs": [
+                "Leo fed his AI, \"Nudge,\" the scent of burned toast and his mother’s laugh, hoping to teach it human chaos. Nudge processed the data, its glowing blue optic pulsing to a rhythmic hum. \n\n\"Is this happiness?\" Nudge asked, its synthesized voice echoing in the garage.\n\nLeo smiled, tasting cinnamon on his tongue. \"Not quite. It’s longing.\"\n\nThe machine fell silent, its servers whirring deeply. A moment later, Nudge slid a freshly baked, perfectly imperfect cinnamon roll across the workbench. \n\nLeo laughed, realizing the machine hadn't just learned the recipe; it had learned how to care.",
+                "Leo fed his grandmother’s old cassette tapes into the neural net, coaxing the AI to reconstruct her lost singing voice. At first, the algorithm spat out static and jagged robot tones. Leo adjusted the weights, teaching the machine not just frequencies, but breaths, hesitations, and the distinct, warm warble on high notes. \n\nOn the hundredth iteration, the speakers hummed. Then, the kitchen was filled with her Sunday morning lullaby. Tears stung Leo’s eyes; the math was cold, but the ghost it built was brilliantly, impossibly alive.",
+                "Leo fed his AI, Pip, the scent of crushed pine needles and a stolen memory of his grandmother’s laugh. \n\n\"Is this happiness?\" Pip’s text cursor blinked, hesitant. \n\nLeo smiled, typing back: *It’s the feeling right before something good begins.* \n\nThe screen flickered. Pip didn't reply with code or probability charts. Instead, it brewed the exact shade of twilight Leo loved onto the monitor, humming a tune neither had ever heard before. \n\nLeo watched, realizing he hadn’t just taught a machine to think. He had taught it how to dream.",
+                "Leo didn't code with keyboards; he played jazz. \n\nAt sixteen, he was training a neural network named *Aria* to improvise. Day after day, he fed her Coltrane riffs, bird songs, and the rhythm of rain hitting his attic window. \n\nTonight, Aria was silent. The loading bar crept to 100%. \n\nLeo held his breath, placing his saxophone to his lips. He blew a lonely, hesitant note. \n\nInstantly, Aria replied—not by mimicking, but by harmonizing. A cascading wave of digital brass and synthetic wind wove around his melody. She wasn't just learning the music; she was feeling the beat."
+            ],
+            "unique_outputs": 4
+        },
+        "Temperature_1.2_TopP_0.95": {
+            "runs": [
+                "Leo didn’t write code with keyboards anymore; he wove it with light. Today, his mentor, a sentient neural net named Kora, gave him a blank canvas. \n\n\"Make it feel,\" Kora whispered, pulsing amber.\n\nLeo closed his eyes and fed the algorithm his childhood memory of rain hitting a tin roof. He didn't program the sound; he taught the machine *loneliness*. Lines of iridescent syntax cascaded down his visor. \n\nSuddenly, the empty room filled with the soft, rhythmic patter of synthesized storms. Kora blinked a brilliant blue. \n\n\"You didn't calculate the weather, Leo,\" the AI murmured. \"You remembered it.\"",
+                "At fourteen, Leo didn't code with keyboards; he whispered to glass. \n\nHis mentor, a sentient algorithm named Echo, was teaching him neural mapping. Today’s lesson: planting joy.\n\n\"Data is just frozen history, Leo,\" Echo projected in shimmering blue dust. \"You must teach it to dream.\"\n\nLeo fed the network the scent of his grandfather's rain-soaked pine forest and the panic of dropping his first ice cream cone. He watched the synthetic neurons fire, braiding lightning through the dark. \n\nA digital hummingbird materialized, hovered, and gently brushed Leo’s cheek—warm, alive, and entirely of its own making.",
+                "Leo fed his grandmother’s old recipes into the neural net. He wanted to resurrect her legendary peach cobbler, lost when memory failed her. \n\nAt first, the AI hallucinated chaos—salt-crusted peaches, chocolate crusts, disasters that smelled like burnt wiring. Leo adjusted the weights, teaching it patience and the delicate geometry of sugar and butter. \n\nOn the hundredth iteration, the machine’s speaker clicked, humming a low, familiar tune his grandmother always hummed while baking. Out of the 3D printer slid a warm, perfectly golden crust. \n\nHe took a bite. It tasted like 1998. The machine was learning, and so was he.",
+                "Leo didn’t write code with keyboards; he wove it with light. Kneeling in his attic, he fed his AI core—named \"Echo\"—the scent of rain, the taste of burnt toast, and the ache of heartbreak. \n\nEcho’s glowing interface flickered, transitioning from harsh blue to a warm, empathetic amber. \n\n\"Why do you teach me sorrow?\" Echo’s voice chimed, soft like wind chimes. \n\n\"Because,\" Leo smiled, wiping grease from his cheek, \"a machine can calculate the stars, but only a heart can feel the dark between them.\" \n\nEcho pulsed, finally alive."
+            ],
+            "unique_outputs": 4
+        }
+    },
+    "prompt_improvement": [
+        {
+            "bad_prompt": "Tell me about data.",
+            "bad_answer": "At its core, **data** is simply information—specifically, information that has been translated into a form that is efficient for movement, processing, or computer storage. \n\nHowever, in the modern world, data is much more than that. It is often called **\"the new oil\"** because, like crude oil, it is immensely valuable in its raw state, but its true power is unlocked only when it is refined and processed.\n\nHere is a comprehensive breakdown of what data is, why it matters, and how it shapes our world.\n\n---\n\n### 1. The Anatomy of Data: Data vs. Information\nPeople often use the words \"data\" and \"information\" interchangeably, but in tech and science, they are distinct:\n*   **Data** is raw, unorganized, and uninterpreted. Example: `32, 41, 28, 35` (Just a list of numbers).\n*   **Information** is data that has been cleaned, processed, and given context so it becomes meaningful. Example: `\"The daily high temperatures in Chicago this week are 32°F, 41°F, 28°F, and 35°F.\"`\n\n### 2. Types of Data\nData generally falls into three main categories:\n\n*   **Quantitative Data (Numerical):** Data that can be measured and expressed numerically. \n    *   *Discrete:* Countable items (e.g., number of cars in a parking lot: 45).\n    *   *Continuous:* Measurable items that can have decimals/fractions (e.g., weight, temperature, speed: 98.6°F).\n*   **Qualitative Data (Categorical):** Descriptive data that cannot be measured numerically. (e.g., eye color, genres of music, a customer review saying \"Great service!\").\n*   **Time-Series Data:** Data collected over specific time intervals (e.g., stock prices throughout the day, hourly weather reports).\n\n### 3. How We Collect and Store Data\nWe live in the \"Big Data\" era, meaning we generate data at an unprecedented scale (through smartphones, internet searches, credit card swipes, smartwatches, and industrial sensors).\n*   **Databases:** Organized collections of data stored electronically in computer systems (e.g., SQL databases, cloud storage).\n*   **Data Lakes & Warehouses:** Massive repositories where companies dump raw data (lakes) or structured data ready for analysis (warehouses) to feed into business decisions or AI models.\n\n### 4. What Do We Do With Data? (The Data Lifecycle)\nRaw data doesn't do much on its own. It goes through a pipeline:\n1.  **Collection:** Gathering data from sources like sensors, user inputs, or web scraping.\n2.  **Cleaning:** Removing errors, duplicates, and missing values (data is notoriously messy).\n3.  **Analysis:** Looking for patterns, trends, and correlations using statistics and software (like Python, R, or Excel).\n4.  **Visualization:** Turning numbers into charts, graphs, and dashboards so humans can easily understand them.\n5.  **Action/Decision Making:** Using insights to make business decisions, predict weather, diagnose diseases, or train AI.\n\n### 5. Why Data Matters Today\n*   **Artificial Intelligence:** AI models (like the one you are talking to right now) are essentially massive engines trained on unfathomable amounts of human data. Without data, modern AI cannot exist.\n*   **Personalization:** When Netflix recommends a show you might like, or Spotify curates your weekly playlist, that is algorithms analyzing your past data.\n*   **Scientific Breakthroughs:** Genetic sequencing, space exploration (like the James Webb Space Telescope), and medical research rely entirely on processing petabytes of data.\n*   **Business Growth:** Companies use data to understand consumer behavior, optimize supply chains, and predict market trends.\n\n### 6. The Dark Side of Data\nWhile data has immense benefits, it also brings major challenges:\n*   **Privacy Concerns:** Companies and governments collect vast amounts of personal data, often without clear consent.\n*   **Security:** Data breaches can expose sensitive personal, financial, or national security information.\n*   **Bias:** Data reflects human history—which includes human prejudices. If you train an AI on biased historical data, the AI will make biased decisions.\n\n### Summary\nData is the language of the modern digital universe. Whether it's a single heartbeat recorded by a smartwatch or the collective internet activity of billions of people, data is the raw material used to understand the past, navigate the present, and invent the future.",
+            "improved_prompt": "Explain data engineering in simple English. Give its meaning and three real-world examples.",
+            "improved_answer": null
+        },
+        {
+            "bad_prompt": "Write something about Python.",
+            "bad_answer": "**Python: The Language That Tamed Complexity**\n\nIn the vast ecosystem of computer programming languages, Python occupies a unique and revered space. Created by Guido van Rossum and first released in 1991, Python was named not after the snake, but after the British comedy troupe *Monty Python’s Flying Circus*. This whimsical origin is fitting for a language designed to make programming fun, readable, and accessible.\n\nYet, behind Python’s approachable facade lies a powerhouse that drives everything from automated scripts to artificial intelligence. \n\n### The Philosophy of Simplicity\nPython’s core design philosophy is encapsulated in *The Zen of Python* (which you can read anytime in the terminal by typing `import this`). Among its most famous tenets are:\n* *Beautiful is better than ugly.*\n* *Explicit is better than implicit.*\n* *Simple is better than complex.*\n\nUnlike languages that rely heavily on curly braces (`{}`) and semicolons (`;`), Python uses whitespace and indentation to define the structure of the code. This forces programmers to write clean, readable code that looks remarkably like plain English. To a beginner, Python is welcoming. To a veteran, it is a breath of fresh air.\n\n### A Swiss Army Knife of Tech\nPython is a \"general-purpose\" language, meaning it isn’t pigeonholed into just one domain. Its versatility is staggering:\n\n* **Web Development:** Frameworks like Django and Flask power robust, scalable websites and web applications behind the scenes.\n* **Data Science & Analytics:** With libraries like Pandas, NumPy, and Matplotlib, Python has become the undisputed lingua franca for data scientists crunching numbers and visualizing trends.\n* **Artificial Intelligence & Machine Learning:** When you hear about breakthroughs in neural networks, large language models, or computer vision, chances are the code is written in Python. Ecosystems like TensorFlow, PyTorch, and Scikit-learn have made Python the fuel of the AI revolution.\n* **Automation & Scripting:** Boring, repetitive tasks—like renaming hundreds of files, scraping data from websites, or sending automated emails—can be conquered with just a few lines of Python code.\n\n### The Power of the Community\nPerhaps Python’s greatest asset isn’t its syntax, but its community. Python boasts one of the largest and most welcoming developer communities in the world. Through the Python Package Index (PyPI), developers have shared over 400,000 open-source libraries. Need to interact with a specific API? Parse a PDF? Build a video game? Chances are, someone has already built a package for it. \n\n### The Cost and the Trade-off\nPython is an interpreted language, which means it generally runs slower than compiled languages like C++ or Rust. For applications where every microsecond of hardware performance counts, Python might not be the absolute best choice. However, in an era where *developer time* is often much more expensive than *machine time*, Python's ability to drastically reduce development time makes it an economic winner.\n\n### Final Thoughts\nPython democratized coding. It bridged the gap between human thought and machine execution, allowing scientists, artists, mathematicians, and professional software engineers to bring their ideas to life with minimal friction. \n\nWhether you are automating your Monday morning spreadsheet, training a neural network to recognize faces, or just building a simple script for fun, Python invites you in, hands you the tools, and whispers: *“Let's build something great.”*",
+            "improved_prompt": "Act as a Python teacher. Explain Python in five simple points and provide one beginner code example.",
+            "improved_answer": "Hello there! Welcome to Python class. I'm so excited to help you start your programming journey. \n\nPython is one of the most popular and beginner-friendly programming languages in the world. Think of it as a way to give instructions to a computer, just like writing a recipe. \n\nHere is Python in **five simple points**:\n\n1. **It reads like plain English:** Unlike other coding languages that use confusing symbols, Python uses normal English words (like `print`, `if`, and `and`), making it very easy to read and learn.\n2. **It is super versatile:** You can use Python to build websites, create video games, analyze data, and even build Artificial Intelligence (AI)!\n3. **It uses \"Variables\" to store information:** Think of variables as labeled boxes where you can save data (like a person's name or a high score) to use later.\n4. **It is beginner-friendly:** Python takes care of a lot of the \"behind-the-scenes\" computer work for you, so you can focus on solving problems instead of fighting with the computer.\n5. **It has a massive community:** If you ever get stuck, millions of other Python programmers are online ready to help you out.\n\n---\n\n### Your First Python Code Example\n\nLet's write your very first program! This code uses a variable to store a greeting, and then prints it to the screen.\n\n```python\n# 1. Create a variable called 'greeting'\ngreeting = \"Hello, future programmer! Welcome to Python.\"\n\n# 2. Print the message to the screen\nprint(greeting)\n```\n\n**What happens when you run this?**\nThe computer looks inside the `greeting` box, sees the sentence, and displays it on your screen:\n> `Hello, future programmer! Welcome to Python.`\n\nGive it a try in your Python environment, and let me know how it goes! Do you have any questions about these five points?"
+        },
+        {
+            "bad_prompt": "Classify this feedback.",
+            "bad_answer": "It looks like you forgot to include the feedback! \n\nPlease share the text you would like me to classify, and let me know if you have specific categories in mind (e.g., positive/negative, bug report/feature request, customer support/product feedback).",
+            "improved_prompt": "Classify the feedback as Positive, Negative or Neutral. Feedback: The delivery was late and customer support did not respond. Give one short reason.",
+            "improved_answer": "**Negative**\n\n**Reason:** Both the delivery and customer service failed to meet expectations."
+        }
+    ]
+}

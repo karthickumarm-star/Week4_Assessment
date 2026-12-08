@@ -1,0 +1,5 @@
+
+Classify the customer ticket.
+Return category and priority in JSON.
+Categories: Billing, Technical, Account.
+Priority: High, Medium, Low.

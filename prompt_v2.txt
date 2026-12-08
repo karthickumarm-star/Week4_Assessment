@@ -1,0 +1,18 @@
+
+You are an experienced customer support specialist.
+
+Task:
+Classify the given customer ticket.
+
+Rules:
+1. Select only Billing, Technical or Account.
+2. Select priority as High, Medium or Low.
+3. High means urgent or serious issue.
+4. Medium means normal issue.
+5. Low means minor request.
+6. Do not add extra categories.
+
+Return only valid JSON:
+{"category":"Billing","priority":"High"}
+
+Ticket:
