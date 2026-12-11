@@ -26,6 +26,18 @@ It helps to analyze resumes and extract important information and skills using a
 - Required Python libraries
 - Gemini API Key
 
+## Architecture
+
+The AI Resume Analyzer works in the following steps:
+
+1. User uploads a resume PDF file.
+2. The system reads the resume content.
+3. The extracted text is sent to the LLM.
+4. The LLM identifies candidate details and technical skills.
+5. The extracted information is converted into structured JSON.
+6. The system evaluates the resume based on the extracted information.
+7. The final result is displayed to the user.
+
 ## Setup
 
 1. Clone the repository.
